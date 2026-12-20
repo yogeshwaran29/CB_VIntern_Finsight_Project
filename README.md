@@ -125,7 +125,3 @@ Each run should produce one audit item and one Slack message.
 ## Tech stack
 
 AWS S3, AWS Lambda, Amazon DynamoDB, IAM, CloudWatch, Python (boto3), Slack Incoming Webhooks.
-
-## Author
-
-<your name> | [LinkedIn](<your-linkedin-url>)
