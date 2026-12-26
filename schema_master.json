@@ -1,0 +1,16 @@
+{
+    "current_version": "v1",
+    "versions": {
+        "v1": {
+            "version": 1.0,
+            "primary_key": "transaction_id",
+            "expected_columns": [
+                {"name": "transaction_id", "type": "string"},
+                {"name": "region", "type": "string"},
+                {"name": "transaction_amount", "type": "float"},
+                {"name": "currency", "type": "string"},
+                {"name": "transaction_date", "type": "string"}
+            ]
+        }
+    }
+}

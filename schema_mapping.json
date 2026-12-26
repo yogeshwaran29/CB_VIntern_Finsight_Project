@@ -1,0 +1,11 @@
+{
+    "txt_amount": "transaction_amount",
+    "amt": "transaction_amount",
+    "trans_id": "transaction_id",
+    "txn_id": "transaction_id",
+    "curr": "currency",
+    "txn_date": "transaction_date",
+    "date": "transaction_date",
+    "area": "region",
+    "loc": "region"
+}
